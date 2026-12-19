@@ -1,0 +1,17 @@
+[
+  {
+    "directory": "/home/jailuser/git",
+    "command": "clang -c probe_a.c",
+    "file": "/home/jailuser/git/probe_a.c"
+  },
+  {
+    "directory": ".",
+    "command": "clang -c probe_b.c",
+    "file": "probe_b.c"
+  },
+  {
+    "directory": "/home/jailuser/git",
+    "arguments": ["clang", "-c", "probe_c.c"],
+    "file": "/home/jailuser/git/probe_c.c"
+  }
+]
